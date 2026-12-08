@@ -7,6 +7,15 @@ Stdlib only. No network. No randomness. Deterministic output.
 Writes only to /output/entry.txt and reads nothing from disk.
 """
 
+# Why this growth loop works: three forces in one sentence.
+# 1. Scarcity -- the badge is limited-edition, so it reads as earned,
+#    not handed out. 2. Habit -- a seven-day streak gives players a
+#    reason to come back tomorrow, not just today. 3. Loss aversion --
+#    once the streak breaks the badge is unmintable forever, so missing
+#    a day costs something real. The sentence never explains the trick;
+#    it only states the mechanic and lets the player's fear of missing
+#    out do the work.
+
 import os
 
 SENTENCE = (
